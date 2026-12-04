@@ -1,0 +1,263 @@
+/* ================= MY ACCOUNT PAGE ================= */
+
+.my-account-section {
+    background: #fff;
+    padding: 66px 0 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111;
+
+    .container {
+        max-width: 860px;
+    }
+
+    .account-layout {
+        --bs-gutter-x: 48px;
+    }
+
+    /* LEFT SIDEBAR */
+
+    .account-sidebar {
+        border: 1px solid #e8e8e8;
+        width: 100%;
+    }
+
+    .account-menu {
+
+        .nav-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 13px;
+            height: 40px;
+            color: #666;
+            background: #fff;
+            border-bottom: 1px solid #ededed;
+            font-size: 12px;
+            font-weight: 400;
+            cursor: pointer;
+            transition: 0.3s;
+
+            &:last-child {
+                border-bottom: none;
+            }
+
+            i {
+                font-size: 11px;
+                color: #555;
+            }
+
+            &:hover {
+                color: #ed4f70;
+            }
+
+            &.active {
+                background: #071b1c;
+                color: #fff;
+
+                i {
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    /* RIGHT CONTENT */
+
+    .account-main-content {
+        width: 100%;
+    }
+
+    /* DASHBOARD */
+
+    .account-dashboard {
+
+        .account-message {
+            background: #f8f8f8;
+            padding: 15px 13px;
+            margin-bottom: 16px;
+            font-size: 12px;
+            line-height: 1.8;
+            color: #222;
+
+            span {
+                cursor: pointer;
+                transition: 0.3s;
+
+                &:hover {
+                    color: #ed4f70;
+                }
+            }
+        }
+    }
+
+    /* OTHER CONTENT BOX */
+
+    .account-content-box {
+        background: #fff;
+        width: 100%;
+
+        h5 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #111;
+        }
+
+        p {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.7;
+        }
+    }
+
+    /* ORDERS TABLE */
+
+    .account-table {
+        font-size: 12px;
+        vertical-align: middle;
+
+        th {
+            font-weight: 600;
+            color: #111;
+            padding: 12px 8px;
+        }
+
+        td {
+            color: #555;
+            padding: 12px 8px;
+        }
+    }
+
+    .account-action-btn {
+        background: #ed4f70;
+        border: 1px solid #ed4f70;
+        border-radius: 0;
+        font-size: 11px;
+        padding: 6px 15px;
+
+        &:hover {
+            background: #071b1c;
+            border-color: #071b1c;
+        }
+    }
+
+    /* ADDRESSES */
+
+    .account-address-box {
+        border: 1px solid #eee;
+        padding: 18px;
+        min-height: 140px;
+
+        h6 {
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 11px;
+        }
+
+        span {
+            font-size: 12px;
+            color: #ed4f70;
+            cursor: pointer;
+        }
+    }
+
+    /* ACCOUNT DETAILS FORM */
+
+    .account-form-group {
+        margin-bottom: 18px;
+
+        .form-label {
+            font-size: 12px;
+            color: #333;
+            margin-bottom: 7px;
+        }
+
+        .form-control {
+            height: 42px;
+            background: #f6f6f6;
+            border: none;
+            border-radius: 0;
+            box-shadow: none;
+            padding: 10px 13px;
+            font-size: 12px;
+
+            &:focus {
+                border: 1px solid #ed4f70;
+                background: #fff;
+            }
+        }
+    }
+
+    .account-password-title {
+        font-size: 14px;
+        margin: 10px 0 15px;
+    }
+
+    /* SAVE BUTTON */
+
+    .account-save-btn {
+        background: #ed4f70;
+        border: 1px solid #ed4f70;
+        border-radius: 0;
+        padding: 11px 23px;
+        font-size: 11px;
+        color: #fff;
+
+        &:hover {
+            background: #071b1c;
+            border-color: #071b1c;
+        }
+    }
+}
+
+/* ================= END MY ACCOUNT ================= */
+
+/* My Account: black button and active/click states */
+.my-account-section {
+  .account-menu .nav-link:hover,
+  .account-menu .nav-link:focus,
+  .account-menu .nav-link:active,
+  .account-menu .nav-link.active,
+  .account-action-btn,
+  .account-action-btn:hover,
+  .account-action-btn:focus,
+  .account-action-btn:active,
+  .account-save-btn,
+  .account-save-btn:hover,
+  .account-save-btn:focus,
+  .account-save-btn:active,
+  .account-download-btn,
+  .account-download-btn:hover,
+  .account-download-btn:focus,
+  .account-download-btn:active {
+    background: #000 !important;
+    border-color: #000 !important;
+    color: #fff !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .account-download-intro {
+    margin-bottom: 16px;
+  }
+
+  .account-download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 13px;
+    border: 1px solid #000;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .3px;
+  }
+
+  .account-download-table td {
+    vertical-align: middle;
+  }
+}

@@ -1,0 +1,59 @@
+
+.wishlist-page {
+  h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .wishlist-table {
+    border: 1px solid #eee;
+
+    th {
+      font-size: 14px;
+      font-weight: 600;
+      color: #333;
+      padding: 18px;
+      background: #f8f8f8;
+    }
+
+    td {
+      padding: 18px;
+      font-size: 14px;
+      color: #555;
+    }
+  }
+
+  .wishlist-product-image {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+  }
+
+  .wishlist-cart-btn {
+    font-size: 12px;
+    padding: 10px 20px;
+  }
+
+  .wishlist-remove {
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    color: #777;
+    cursor: pointer;
+
+    &:hover {
+      color: #e63946;
+    }
+  }
+}
+
+
+/* Keep the Wishlist Add to Cart button square in every state */
+.wishlist-page .wishlist-cart-btn,
+.wishlist-page .wishlist-cart-btn:hover,
+.wishlist-page .wishlist-cart-btn:focus,
+.wishlist-page .wishlist-cart-btn:active {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}

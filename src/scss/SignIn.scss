@@ -1,0 +1,159 @@
+.shop-page-title {
+  background-color: #eeeeee;
+  text-align: center;
+  padding: 50px 15px;
+  width: 100%;
+  margin: 0;
+
+  h2 {
+    color: #333;
+    font-size: 30px;
+    font-weight: 600;
+  }
+
+  p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 0;
+  }
+}
+
+.sign-in-page {
+  width: 100%;
+  min-height: 443px;
+  background: #ffffff;
+  border-top: 1px solid #eeeeee;
+  padding-top: 65px;
+
+  .sign-in-heading {
+    h2 {
+      color: #080808;
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.15;
+      margin-bottom: 13px;
+    }
+
+    p {
+      color: #25213b;
+      font-size: 10px;
+      line-height: 19px;
+      margin-bottom: 0;
+    }
+  }
+
+  .sign-in-content {
+    max-width: 842px;
+    margin: 41px auto 0;
+    align-items: center;
+  }
+
+  .sign-in-form {
+    padding-right: 0;
+
+    .form-control {
+      width: 410px;
+      height: 34px;
+      background: #f6f6f6;
+      border: 1px solid transparent;
+      border-radius: 0;
+      padding: 8px 13px;
+      font-size: 10px;
+      color: #333333;
+      box-shadow: none;
+
+      &::placeholder {
+        color: #8bb0c0;
+        opacity: 1;
+      }
+
+      &:focus {
+        background: #ffffff;
+        border-color: #e95070;
+        box-shadow: none;
+      }
+
+      &.is-invalid {
+        border-color: #dc3545;
+      }
+    }
+
+    .mb-3 {
+      margin-bottom: 19px !important;
+    }
+
+    .invalid-feedback {
+      font-size: 11px;
+    }
+
+    .sign-in-btn {
+      width: 97px;
+      height: 35px;
+      background: #e95070;
+      border: none;
+      border-radius: 0;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 500;
+      margin-top: 1px;
+
+      &:hover {
+        background: #d93f60;
+      }
+    }
+
+    .forgot-password {
+      margin-top: 16px;
+
+      a {
+        color: #777777;
+        font-size: 9px;
+        text-decoration: none;
+
+        &:hover {
+          color: #e95070;
+        }
+      }
+    }
+
+    .success-message {
+      color: #198754;
+      font-size: 11px;
+      margin-top: 10px;
+    }
+  }
+
+  .create-account {
+    text-align: center;
+    padding-left: 0;
+
+    h5 {
+      color: #111111;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #25213b;
+      font-size: 11px;
+      line-height: 19px;
+      margin-bottom: 20px;
+    }
+
+    .create-account-btn {
+      width: 156px;
+      height: 36px;
+      background: #e95070;
+      border: none;
+      border-radius: 0;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 500;
+
+      &:hover {
+        background: #d93f60;
+      }
+    }
+  }
+}

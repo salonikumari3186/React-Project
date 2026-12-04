@@ -1,0 +1,430 @@
+
+.news-grid-page {
+  width: 100%;
+  background: #fff;
+  color: #111;
+}
+
+/* Page Header */
+
+.news-page-header {
+  background: #f1f1f1;
+  text-align: center;
+  padding: 1px 0 22px;
+
+  h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+    margin: 0 0 3px;
+  }
+
+  .news-breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    color: #222;
+
+    a {
+      color: #222;
+      text-decoration: none;
+
+      &:hover {
+        color: #e95070;
+      }
+    }
+  }
+}
+
+/* Main Blog Layout */
+
+.news-blog-container {
+  max-width: 1170px;
+  padding-top: 52px;
+  padding-bottom: 0;
+}
+
+.news-posts-row {
+  row-gap: 35px;
+}
+
+/* Blog Card */
+
+.news-blog-card {
+  margin-bottom: 0;
+
+  .news-blog-image {
+    display: block;
+    width: 100%;
+    height: 185px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.06);
+    }
+  }
+
+  .news-post-meta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+
+    span {
+      color: #777;
+      font-size: 10px;
+    }
+
+    .news-comment {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+
+      svg {
+        font-size: 10px;
+        color: #777;
+      }
+    }
+  }
+
+  h4 {
+    font-size: 15px;
+    line-height: 1.35;
+    font-weight: 500;
+    margin: 0;
+    min-height: 40px;
+
+    a {
+      color: #111;
+      text-decoration: none;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #e95070;
+      }
+    }
+  }
+
+  .news-pink-line {
+    width: 48px;
+    height: 2px;
+    background: #d65a7c;
+    margin-top: 10px;
+  }
+}
+
+/* Sidebar */
+
+.news-sidebar {
+  padding-left: 10px;
+}
+
+.news-sidebar-box {
+  border: 1px solid #eee;
+  padding: 20px;
+  margin-bottom: 22px;
+  background: #fff;
+
+  h5 {
+    font-size: 13px;
+    font-weight: 500;
+    color: #111;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+  }
+}
+
+/* Search */
+
+/* Search Box Icon Fix */
+
+.news-search-form {
+  position: relative;
+  width: 100%;
+}
+
+.news-search-form .form-control {
+  width: 100%;
+  height: 60px;
+  padding: 10px 55px 10px 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 0;
+  box-shadow: none;
+  outline: none;
+}
+
+.news-search-form button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 55px;
+  height: 60px;
+  border: none;
+  background: transparent;
+  color: #071c1f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.news-search-form button:hover {
+  color: #80b500;
+}
+
+
+
+/* Author */
+
+.news-author-box {
+  img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    margin-bottom: 12px;
+  }
+
+  h6 {
+    font-size: 12px;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 4px;
+  }
+
+  p {
+    font-size: 10px;
+    color: #999;
+    margin: 0;
+  }
+}
+
+/* Recent Posts */
+
+.news-recent-box {
+  padding-bottom: 5px;
+}
+
+.news-recent-item {
+  display: flex;
+  gap: 12px;
+  padding: 0 0 16px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #f1f1f1;
+
+  &:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+
+  .news-recent-image {
+    display: block;
+    flex: 0 0 65px;
+    height: 65px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .news-recent-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .news-recent-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+
+    span {
+      color: #d65a7c;
+      font-size: 9px;
+    }
+
+    svg {
+      font-size: 9px;
+      margin-right: 3px;
+    }
+  }
+
+  .news-recent-title {
+    display: block;
+    color: #222;
+    font-size: 10px;
+    line-height: 1.4;
+    text-decoration: none;
+
+    &:hover {
+      color: #d65a7c;
+    }
+  }
+
+  .news-recent-line {
+    width: 16px;
+    height: 2px;
+    background: #d65a7c;
+    margin-top: 6px;
+  }
+}
+
+/* Categories */
+
+.news-categories-box {
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      margin-bottom: 9px;
+
+      a {
+        color: #777;
+        font-size: 11px;
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: #d65a7c;
+          padding-left: 3px;
+        }
+      }
+    }
+  }
+}
+
+/* Tags */
+
+.news-tags-box {
+  .news-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 5px;
+
+    a {
+      color: #777;
+      font-size: 10px;
+      text-decoration: none;
+
+      &::after {
+        content: "/";
+        margin-left: 5px;
+        color: #aaa;
+      }
+
+      &:hover {
+        color: #d65a7c;
+      }
+    }
+  }
+}
+
+/* Pagination */
+
+.news-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 30px 0 65px;
+
+  button {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #f5f5f5;
+    color: #777;
+    font-size: 12px;
+    transition: all 0.3s ease;
+
+    &:hover,
+    &.active {
+      background: #e95070;
+      color: #fff;
+    }
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+  .news-blog-card {
+    .news-blog-image {
+      height: 160px;
+    }
+
+    h4 {
+      font-size: 14px;
+    }
+  }
+
+  .news-sidebar {
+    padding-left: 0;
+  }
+
+  .news-sidebar-box {
+    padding: 14px;
+  }
+
+  .news-author-box img {
+    height: 170px;
+  }
+}
+
+@media (max-width: 767px) {
+  .news-blog-container {
+    padding-top: 35px;
+  }
+
+  .news-blog-card {
+    .news-blog-image {
+      height: 190px;
+    }
+  }
+
+  .news-sidebar {
+    margin-top: 45px;
+  }
+}
+
+@media (max-width: 575px) {
+  .news-page-header {
+    padding-bottom: 18px;
+  }
+
+  .news-blog-card {
+    margin-bottom: 10px;
+
+    .news-blog-image {
+      height: 230px;
+    }
+
+    h4 {
+      font-size: 16px;
+    }
+  }
+
+  .news-posts-row {
+    row-gap: 28px;
+  }
+
+  .news-pagination {
+    padding-bottom: 40px;
+  }
+}

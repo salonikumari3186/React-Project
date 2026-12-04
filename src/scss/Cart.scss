@@ -1,0 +1,96 @@
+
+.cart-table {
+  font-size: 13px;
+  border-color: #eeeeee;
+}
+
+.cart-table th {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #333;
+  padding: 14px 10px;
+  background: #f8f8f8;
+  white-space: nowrap;
+}
+
+.cart-table td {
+  padding: 15px 10px;
+  font-size: 13px;
+  color: #555;
+}
+
+.cart-table img {
+  border-radius: 3px;
+}
+
+.cart-table button {
+  transition: 0.3s;
+}
+
+.cart-table button:hover {
+  color: #e55472;
+}
+
+.cart-table .btn {
+  font-size: 11px;
+  letter-spacing: 0.3px;
+  padding: 7px 13px;
+}
+
+.cart-table td .btn {
+  padding: 2px 7px;
+  font-size: 13px;
+}
+
+.cart-table td button.bg-transparent {
+  font-size: 21px !important;
+}
+
+.cart-total-box {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 25px;
+}
+
+.cart-total-box h4 {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.cart-total-box span,
+.cart-total-box strong {
+  font-size: 13px;
+}
+
+.cart-total-box h5 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.cart-total-box .btn {
+  font-size: 12px;
+  padding: 11px;
+  letter-spacing: 0.4px;
+}
+
+@media (max-width: 576px) {
+  .cart-table th,
+  .cart-table td {
+    padding: 10px 7px;
+  }
+
+  .cart-total-box {
+    padding: 18px;
+  }
+}
+
+
+/* Square coupon and update-cart buttons */
+.cart-square-btn,
+.cart-square-btn:hover,
+.cart-square-btn:focus,
+.cart-square-btn:active {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}

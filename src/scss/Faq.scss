@@ -1,0 +1,370 @@
+.fiama-faq-page {
+  background: #fff;
+  color: #071c1f;
+  font-family: inherit;
+
+  /* =========================================
+     BREADCRUMB
+  ========================================= */
+
+  .faq-breadcrumb {
+    background: #f7f7f7;
+    padding: 12px 0 15px;
+    text-align: center;
+    min-height: 85px;
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 5px;
+    }
+  }
+
+  .faq-breadcrumb-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+
+    a {
+      color: #071c1f;
+      text-decoration: none;
+      transition: 0.3s;
+
+      &:hover {
+        color: #ed4e70;
+      }
+    }
+  }
+
+  /* =========================================
+     MAIN CONTAINER
+  ========================================= */
+
+  .faq-main-container {
+    max-width: 1170px;
+    padding-top: 65px;
+    padding-bottom: 75px;
+  }
+
+  /* =========================================
+     FAQ ACCORDION
+  ========================================= */
+
+  .fiama-faq-accordion {
+    border: 1px solid #e8e8e8;
+    border-radius: 0;
+
+    .accordion-item {
+      border: 0;
+      border-bottom: 1px solid #e8e8e8;
+      border-radius: 0;
+      background: #fff;
+
+      &:last-child {
+        border-bottom: 0;
+      }
+    }
+
+    /* QUESTION BUTTON */
+
+    .accordion-button {
+      padding: 15px 34px;
+      min-height: 52px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #071c1f;
+      background: #fff;
+      box-shadow: none;
+      border-radius: 0;
+      transition: all 0.3s ease;
+
+      &::after {
+        width: 16px;
+        height: 16px;
+        background-size: 14px;
+      }
+
+      &:hover {
+        color: #ed4e70;
+        background: #fafafa;
+      }
+
+      &:not(.collapsed) {
+        color: #555;
+        background: #fff;
+        box-shadow: none;
+
+        &::after {
+          filter: invert(48%) sepia(49%) saturate(1176%)
+            hue-rotate(302deg) brightness(95%) contrast(91%);
+        }
+      }
+
+      &:focus {
+        box-shadow: none;
+        border-color: transparent;
+      }
+    }
+
+    /* ANSWER */
+
+    .accordion-body {
+      padding: 12px 34px 35px;
+      font-size: 13px;
+      line-height: 1.85;
+      color: #555;
+
+      p {
+        margin: 0;
+      }
+    }
+  }
+
+  /* =========================================
+     VIDEO ANSWER
+  ========================================= */
+
+  .faq-answer-with-video {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    p {
+      flex: 1;
+    }
+  }
+
+  .faq-video-thumbnail {
+    width: 84px;
+    height: 84px;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .faq-play-button {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 50px;
+      height: 50px;
+      border: none;
+      background: rgba(255, 255, 255, 0.95);
+      color: #ed4e70;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 13px;
+    }
+  }
+
+  /* =========================================
+     SIDEBAR
+  ========================================= */
+
+  .faq-sidebar {
+    padding-left: 15px;
+  }
+
+  .faq-sidebar-widget {
+    margin-bottom: 28px;
+
+    h5 {
+      font-size: 14px;
+      font-weight: 600;
+      margin: 0 0 20px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e8e8e8;
+      color: #071c1f;
+    }
+  }
+
+  /* CATEGORIES */
+
+  .faq-category-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      margin-bottom: 10px;
+
+      a {
+        font-size: 12px;
+        color: #777;
+        text-decoration: none;
+        transition: 0.3s;
+
+        &:hover {
+          color: #ed4e70;
+          padding-left: 4px;
+        }
+      }
+    }
+  }
+
+  /* COLORS */
+
+  .faq-color-list {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    .faq-color-circle {
+      width: 23px;
+      height: 23px;
+      border: 1px solid #eee;
+      border-radius: 50%;
+      display: inline-block;
+      cursor: pointer;
+      transition: transform 0.2s;
+
+      &:hover {
+        transform: scale(1.2);
+      }
+    }
+  }
+
+  /* TAGS */
+
+  .faq-tags {
+    font-size: 12px;
+    line-height: 2.8;
+    color: #777;
+
+    a {
+      color: #777;
+      text-decoration: none;
+      transition: 0.3s;
+
+      &:hover {
+        color: #ed4e70;
+      }
+    }
+
+    .faq-tag-separator {
+      color: #777;
+      padding: 0 3px;
+    }
+  }
+
+  /* =========================================
+     SUPPORT SECTION
+  ========================================= */
+
+  .faq-support {
+    text-align: center;
+    margin-top: 65px;
+
+    h5 {
+      font-size: 17px;
+      font-weight: 500;
+      margin-bottom: 25px;
+      color: #071c1f;
+    }
+
+    .faq-contact-button {
+      display: inline-block;
+      border: none;
+      border-radius: 0;
+      background: #ed4e70;
+      color: #fff;
+      padding: 13px 35px;
+      font-size: 13px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: #071c1f;
+        color: #fff;
+      }
+    }
+
+    .faq-support-phone {
+      margin-top: 22px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 7px;
+
+      a {
+        font-size: 14px;
+        color: #071c1f;
+        text-decoration: none;
+
+        &:hover {
+          color: #ed4e70;
+        }
+      }
+
+      .faq-phone-icon {
+        font-size: 17px;
+        color: #071c1f;
+      }
+    }
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+  .fiama-faq-page {
+    .faq-sidebar {
+      padding-left: 0;
+      margin-top: 35px;
+    }
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 575px) {
+  .fiama-faq-page {
+    .faq-main-container {
+      padding-top: 35px;
+      padding-bottom: 45px;
+    }
+
+    .fiama-faq-accordion {
+      .accordion-button {
+        padding: 13px 15px;
+        font-size: 13px;
+      }
+
+      .accordion-body {
+        padding: 12px 15px 25px;
+      }
+    }
+
+    .faq-answer-with-video {
+      flex-direction: column;
+    }
+
+    .faq-video-thumbnail {
+      width: 90px;
+      height: 90px;
+    }
+
+    .faq-support {
+      margin-top: 40px;
+
+      h5 {
+        font-size: 15px;
+      }
+    }
+  }
+}

@@ -1,0 +1,256 @@
+.register-page {
+  width: 100%;
+  background: #ffffff;
+  color: #111111;
+  font-family: Arial, sans-serif;
+
+  // Top Header
+  .register-top-header {
+    min-height: 70px;
+    background: #f1f1f1;
+
+    .register-breadcrumb {
+      padding-top: 0;
+
+      h4 {
+        font-size: 22px;
+        font-weight: 600;
+        margin: 0 0 5px;
+        line-height: 26px;
+        color: #000000;
+      }
+
+      p {
+        font-size: 13px;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+        a {
+          color: #111111;
+          text-decoration: none;
+
+          &:hover {
+            color: #e95070;
+          }
+        }
+      }
+    }
+  }
+
+  // Heading
+  .register-heading {
+    padding-top: 65px;
+
+    h2 {
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #080808;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #25213b;
+      font-size: 14px;
+      line-height: 23px;
+      margin-bottom: 0;
+    }
+  }
+
+  // Register Form
+  .register-form-row {
+    max-width: 410px;
+    margin: 41px auto 0;
+
+    .register-group {
+      margin-bottom: 20px;
+
+      .form-control {
+        width: 100%;
+        height: 42px;
+        border: 1px solid transparent;
+        border-radius: 0;
+        background: #f6f6f6;
+        padding: 8px 13px;
+        font-size: 13px;
+        color: #333333;
+        box-shadow: none;
+
+        &::placeholder {
+          color: #8bb0c0;
+          opacity: 1;
+        }
+
+        &:focus {
+          background: #ffffff;
+          border-color: #e95070;
+          box-shadow: none;
+        }
+
+        &.is-invalid {
+          border-color: #dc3545;
+        }
+      }
+
+      .invalid-feedback {
+        font-size: 12px;
+      }
+    }
+
+    // Checkboxes
+    .register-consent {
+      margin-top: 18px;
+
+      .form-check {
+        display: flex;
+        align-items: flex-start;
+        gap: 5px;
+        padding-left: 0;
+        margin-bottom: 5px;
+
+        .form-check-input {
+          width: 13px;
+          height: 13px;
+          min-width: 13px;
+          border-radius: 0;
+          margin: 4px 0 0;
+          box-shadow: none;
+          cursor: pointer;
+
+          &:checked {
+            background-color: #e95070;
+            border-color: #e95070;
+          }
+        }
+
+        .form-check-label {
+          color: #777777;
+          font-size: 13px;
+          line-height: 20px;
+          cursor: pointer;
+        }
+      }
+
+      small {
+        display: block;
+        font-size: 12px;
+        margin-bottom: 7px;
+      }
+    }
+
+    // Register Button
+    .register-btn {
+      width: 170px;
+      height: 42px;
+      background: #e95070;
+      border: none;
+      border-radius: 0;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 18px;
+
+      &:hover {
+        background: #d93f60;
+      }
+    }
+
+    .register-success {
+      color: #198754;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+  }
+
+  // Footer Navbar
+  // .register-footer {
+  //   margin-top: 12px;
+  //   border-top: 1px solid #eeeeee;
+
+  //   .footer-navbar {
+  //     min-height: 49px;
+  //     border-bottom: 1px solid #dddddd;
+  //     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
+
+  //     .footer-logo {
+  //       font-size: 25px;
+  //       font-weight: 800;
+  //       color: #111111;
+  //       text-decoration: none;
+  //       letter-spacing: -1px;
+
+  //       span {
+  //         color: #e95070;
+  //       }
+  //     }
+
+  //     // .footer-links {
+  //     //   display: flex;
+  //     //   justify-content: space-between;
+  //     //   align-items: center;
+
+  //     //   a {
+  //     //     color: #111111;
+  //     //     text-decoration: none;
+  //     //     font-size: 9px;
+  //     //     font-weight: 500;
+
+  //     //     &:hover {
+  //     //       color: #e95070;
+  //     //     }
+  //     //   }
+  //     // }
+  //   }
+
+  //   // Footer Bottom
+  //   // .footer-bottom {
+  //   //   padding-top: 2px;
+  //   //   min-height: 166px;
+
+  //   //   p {
+  //   //     color: #25213b;
+  //   //     font-size: 11px;
+  //   //     margin-bottom: 20px;
+  //   //   }
+
+  //   //   .footer-legal {
+  //   //     display: flex;
+  //   //     justify-content: center;
+  //   //     align-items: center;
+  //   //     gap: 15px;
+
+  //   //     a {
+  //   //       color: #25213b;
+  //   //       text-decoration: none;
+  //   //       font-size: 10px;
+
+  //   //       &:hover {
+  //   //         color: #e95070;
+  //   //       }
+  //   //     }
+
+  //   //     span {
+  //   //       color: #25213b;
+  //   //       font-size: 10px;
+  //   //     }
+  //   //   }
+
+  //   //   .already-account {
+  //   //     margin-top: 38px;
+
+  //   //     a {
+  //   //       color: #777777;
+  //   //       font-size: 11px;
+  //   //       text-decoration: none;
+
+  //   //       &:hover {
+  //   //         color: #e95070;
+  //   //       }
+  //   //     }
+  //   //   }
+  //   // }
+  // }
+}

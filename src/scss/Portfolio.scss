@@ -1,0 +1,134 @@
+
+.portfolio-banner {
+  background: #f8f8f8;
+  text-align: center;
+  padding: 45px 15px;
+
+  h2 {
+    font-size: 30px;
+    color: #333;
+    font-weight: 600;
+  }
+}
+
+.portfolio-section {
+  padding: 70px 0;
+}
+
+.portfolio-title {
+  margin-bottom: 40px;
+
+  h6 {
+    color: #e63946;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+  }
+
+  h2 {
+    color: #333;
+    font-size: 30px;
+    margin-bottom: 12px;
+  }
+
+  p {
+    color: #777;
+    font-size: 14px;
+  }
+}
+
+.portfolio-row {
+  row-gap: 25px;
+}
+
+.portfolio-item {
+  position: relative;
+  overflow: hidden;
+  height: 260px;
+  cursor: pointer;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  &:hover img {
+    transform: scale(1.1);
+  }
+
+  .portfolio-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.4s ease;
+
+    h5 {
+      color: white;
+      font-size: 18px;
+      text-align: center;
+    }
+  }
+
+  &:hover .portfolio-overlay {
+    opacity: 1;
+  }
+}
+
+.portfolio-learn-more {
+  margin-top: 45px;
+}
+
+.portfolio-btn {
+  background: #e63946 !important;
+  border: 1px solid #e63946 !important;
+  border-radius: 0 !important;
+  padding: 13px 35px !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+
+  &:hover {
+    background: #333 !important;
+    border-color: #333 !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .portfolio-item {
+    height: 180px;
+  }
+
+  .portfolio-title h2 {
+    font-size: 23px;
+  }
+}
+
+.portfolio-filter {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 35px;
+
+  button {
+    border: none;
+    background: transparent;
+    color: #555;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 8px 0;
+    transition: 0.3s;
+
+    &:hover,
+    &.active {
+      color: #e63946;
+    }
+  }
+}

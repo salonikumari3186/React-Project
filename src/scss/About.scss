@@ -1,0 +1,534 @@
+.fiama-about {
+  color: #071c1f;
+  background: #fff;
+
+  a {
+    text-decoration: none;
+  }
+
+  /* BREADCRUMB */
+  .about-breadcrumb {
+    text-align: center;
+    padding: 18px 0 22px;
+    background: #f8f8f8;
+
+    h1 {
+      font-size: 23px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .about-breadcrumb-links {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      font-size: 11px;
+
+      a {
+        color: #071c1f;
+
+        &:hover {
+          color: #ed4e70;
+        }
+      }
+    }
+  }
+
+  /* SERVICES */
+  .about-services {
+    padding: 65px 0 60px;
+  }
+
+  .about-service-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+
+    h6 {
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 7px;
+    }
+
+    p {
+      font-size: 12px;
+      color: #888;
+      margin: 0;
+    }
+  }
+
+  .about-service-icon {
+    font-size: 34px;
+    color: #071c1f;
+    transition: 0.3s;
+
+    &:hover {
+      color: #ed4e70;
+      transform: translateY(-5px);
+    }
+  }
+
+  /* ABOUT DESCRIPTION */
+  .about-description {
+    padding: 25px 0 65px;
+
+    h2 {
+      font-size: 27px;
+      font-weight: 500;
+      margin-bottom: 25px;
+    }
+
+    p {
+      font-size: 13px;
+      line-height: 1.9;
+      color: #555;
+      margin-bottom: 20px;
+    }
+  }
+
+  /* VIDEO BANNER */
+  .about-video-section {
+    padding-bottom: 60px;
+  }
+
+  .about-video-banner {
+    min-height: 220px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.08);
+      transition: 0.4s;
+    }
+
+    &:hover::before {
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    &:hover .about-video-play {
+      transform: scale(1.12);
+      background: #ed4e70;
+      color: #fff;
+    }
+  }
+
+  .about-video-play {
+    position: relative;
+    z-index: 1;
+    height: 55px;
+    width: 55px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    color: #fff;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+  }
+
+  /* SECTION TITLE */
+  .about-section-title {
+    text-align: center;
+    margin-bottom: 48px;
+
+    h2 {
+      font-size: 30px;
+      font-weight: 700;
+      text-transform: lowercase;
+      margin-bottom: 10px;
+      color: #071c1f;
+    }
+
+    span {
+      display: block;
+      width: 75px;
+      height: 2px;
+      background: #ed4e70;
+      margin: auto;
+    }
+  }
+
+  /* CLIENT SAYS */
+  .about-testimonials {
+    padding: 65px 0 75px;
+    text-align: center;
+    background: #fff;
+  }
+
+  .about-testimonial-slider {
+    position: relative;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 0 55px;
+  }
+
+  .about-client-avatars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  .about-client-avatar {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-left: -10px;
+    position: relative;
+    background: #f3e5e7;
+    flex-shrink: 0;
+
+    &:first-child {
+      margin-left: 0;
+    }
+
+    &.active {
+      width: 95px;
+      height: 95px;
+      z-index: 2;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    span {
+      display: none;
+      position: absolute;
+      inset: 0;
+      justify-content: center;
+      align-items: center;
+      color: #9b7780;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    &.avatar-fallback {
+      img {
+        display: none;
+      }
+
+      span {
+        display: flex;
+      }
+    }
+
+    &.active.avatar-fallback {
+      background: #ed4e70;
+
+      span {
+        color: #fff;
+      }
+    }
+  }
+
+  .about-testimonial-content {
+    max-width: 730px;
+    margin: 0 auto;
+
+    p {
+      font-size: 15px;
+      line-height: 1.85;
+      color: #444;
+      margin: 0 auto 20px;
+    }
+
+    h5 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #071c1f;
+      margin-bottom: 5px;
+    }
+
+    > span {
+      font-size: 13px;
+      color: #071c1f;
+    }
+  }
+
+  .about-testimonial-arrow {
+    position: absolute;
+    top: 55%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid #e3e8ec;
+    background: #fff;
+    color: #071c1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    transition: all 0.3s;
+    z-index: 3;
+
+    &:hover {
+      background: #ed4e70;
+      border-color: #ed4e70;
+      color: #fff;
+    }
+
+    &.left {
+      left: 0;
+    }
+
+    &.right {
+      right: 0;
+    }
+  }
+
+  /* DEAL BANNER */
+  .about-deal-section {
+    padding: 20px 0 70px;
+  }
+
+  .about-deal-banner {
+    min-height: 260px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 35px 9%;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.18);
+      transition: 0.4s;
+    }
+
+    &:hover::before {
+      background: rgba(255, 255, 255, 0.38);
+    }
+
+    &:hover .about-deal-content {
+      transform: translateX(10px);
+    }
+
+    &:hover .about-shop-button {
+      background: #071c1f;
+      transform: translateY(-3px);
+    }
+  }
+
+  .about-deal-content {
+    position: relative;
+    z-index: 1;
+    transition: 0.4s;
+
+    > span {
+      font-size: 13px;
+      color: #777;
+    }
+
+    h2 {
+      font-size: clamp(27px, 4vw, 38px);
+      font-weight: 400;
+      line-height: 1.2;
+      margin: 12px 0 22px;
+    }
+  }
+
+  .about-shop-button {
+    background: #ed4e70;
+    border: none;
+    border-radius: 30px;
+    padding: 11px 30px;
+    font-size: 12px;
+    transition: 0.3s;
+
+    &:hover {
+      background: #071c1f;
+    }
+  }
+
+  /* LATEST NEWS */
+  .about-latest-news {
+    padding: 10px 0 80px;
+
+    .carousel {
+      padding: 0 35px;
+    }
+
+    .carousel-item {
+      padding-bottom: 5px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: 30px;
+      opacity: 1;
+    }
+
+    .carousel-control-prev {
+      left: -5px;
+    }
+
+    .carousel-control-next {
+      right: -5px;
+    }
+  }
+
+  .about-news-arrow {
+    color: #777;
+    font-size: 17px;
+    transition: 0.3s;
+
+    &:hover {
+      color: #ed4e70;
+    }
+  }
+
+  .about-news-card {
+    height: 100%;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+
+    .about-news-image {
+      display: block;
+      overflow: hidden;
+      height: 195px;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s;
+      }
+
+      &:hover img {
+        transform: scale(1.08);
+      }
+    }
+
+    .card-body {
+      padding: 15px 0;
+    }
+  }
+
+  .about-news-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #888;
+    font-size: 11px;
+    margin-bottom: 12px;
+
+    svg {
+      margin-right: 5px;
+    }
+  }
+
+  .about-news-title {
+    display: block;
+    color: #071c1f;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    transition: 0.3s;
+
+    &:hover {
+      color: #ed4e70;
+    }
+  }
+
+  .about-news-read-more {
+    display: inline-block;
+    color: #071c1f;
+    font-size: 11px;
+    font-weight: 600;
+    border-bottom: 1px solid #ed4e70;
+    padding-bottom: 5px;
+
+    &:hover {
+      color: #ed4e70;
+    }
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 767px) {
+  .fiama-about {
+    .about-services {
+      padding: 40px 0;
+    }
+
+    .about-service-item {
+      justify-content: flex-start;
+    }
+
+    .about-description {
+      padding: 20px 0 40px;
+
+      h2 {
+        font-size: 23px;
+      }
+    }
+
+    .about-video-banner {
+      min-height: 170px;
+    }
+
+    .about-testimonials {
+      padding: 45px 0;
+    }
+
+    .about-testimonial-slider {
+      padding: 0 35px;
+    }
+
+    .about-client-avatar {
+      width: 55px;
+      height: 55px;
+
+      &.active {
+        width: 72px;
+        height: 72px;
+      }
+    }
+
+    .about-testimonial-content p {
+      font-size: 13px;
+    }
+
+    .about-testimonial-arrow {
+      width: 32px;
+      height: 32px;
+      font-size: 11px;
+    }
+
+    .about-deal-banner {
+      min-height: 220px;
+      padding: 25px;
+      background-position: center;
+    }
+
+    .about-news-card .about-news-image {
+      height: 220px;
+    }
+
+    .about-latest-news .carousel {
+      padding: 0 15px;
+    }
+  }
+}

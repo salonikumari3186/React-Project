@@ -1,0 +1,247 @@
+.fiama-footer {
+  background-color: #252727;
+  color: #999999;
+  position: relative;
+  margin-top: 0;
+
+  &-container {
+    max-width: 1625px;
+    padding: 115px 20px 0;
+    margin: 0 auto;
+  }
+
+  h5 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 40px;
+  }
+
+  // Footer Navigation
+  .footer-nav {
+    gap: 0;
+  }
+
+  .footer-nav-link {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    padding: 0;
+    margin-bottom: 23px;
+    color: #999999;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &::before {
+      content: "//";
+      display: inline-block;
+      width: 0;
+      height: 1.5em;
+      line-height: 1.5;
+      flex: 0 0 auto;
+      opacity: 0;
+      overflow: hidden;
+      color: #ff3b55;
+      white-space: nowrap;
+      transition: width 0.3s ease, opacity 0.3s ease;
+    }
+
+    &:hover,
+    &:focus {
+      color: #ff3b55;
+
+      &::before {
+        width: 26px;
+        opacity: 1;
+      }
+    }
+  }
+
+  // About Shop
+  .footer-about {
+    color: #999999;
+    font-size: 17px;
+    line-height: 1.85;
+    margin-bottom: 28px;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: #ff3b55;
+    }
+  }
+
+  // Contact Details
+  .footer-contact {
+    p {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: #999999;
+      font-size: 17px;
+      line-height: 1.5;
+      margin-bottom: 8px;
+      transition: color 0.3s ease;
+
+      svg {
+        font-size: 17px;
+        min-width: 18px;
+      }
+
+      &:hover {
+        color: #ff3b55;
+      }
+    }
+  }
+
+  // Payment Icons
+  .footer-payments {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+
+    svg {
+      color: #999999;
+      font-size: 29px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        color: #ff3b55;
+        transform: translateY(-3px);
+      }
+    }
+  }
+
+  // Footer Bottom
+  .footer-bottom {
+    border-top: 1px solid #414141;
+    margin-top: 85px;
+    padding: 22px 20px 0;
+
+    .copyright {
+      color: #999999;
+      font-size: 14px;
+      margin-bottom: 0;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: #ff3b55;
+      }
+    }
+  }
+
+  // Social Icons
+  .footer-social {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+
+    .nav-link {
+      color: #999999;
+      padding: 0;
+      font-size: 15px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        color: #ff3b55;
+        transform: translateY(-3px);
+      }
+    }
+  }
+
+  // Back To Top
+  .footer-back-top {
+    position: absolute;
+    top: 72%;
+    right: 45px;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 0;
+    background-color: #ffffff;
+    color: #111111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(45deg);
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    svg {
+      font-size: 23px;
+      transform: rotate(-45deg);
+    }
+
+    &:hover {
+      background-color: #ff3b55;
+      color: #ffffff;
+    }
+  }
+}
+
+// Tablet Responsive
+@media (max-width: 1199px) {
+  .fiama-footer {
+    &-container {
+      padding-top: 75px;
+    }
+
+    h5 {
+      margin-bottom: 28px;
+    }
+
+    .footer-bottom {
+      margin-top: 45px;
+    }
+  }
+}
+
+// Mobile Responsive
+@media (max-width: 767px) {
+  .fiama-footer {
+    &-container {
+      padding: 55px 25px 0;
+    }
+
+    h5 {
+      font-size: 16px;
+      margin-bottom: 22px;
+    }
+
+    .footer-nav-link {
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    .footer-about,
+    .footer-contact p {
+      font-size: 15px;
+    }
+
+    .footer-bottom {
+      margin-top: 35px;
+      padding: 20px 0 30px;
+    }
+
+    .footer-social {
+      justify-content: flex-start;
+      margin-top: 20px;
+      gap: 25px;
+    }
+
+    .footer-back-top {
+      top: auto;
+      right: 20px;
+      bottom: 25px;
+      width: 42px;
+      height: 42px;
+    }
+  }
+}

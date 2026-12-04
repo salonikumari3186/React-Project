@@ -1,0 +1,389 @@
+
+.portfolio-details-page {
+  width: 100%;
+  background: #ffffff;
+  color: #111111;
+
+  // Page Header
+  .portfolio-details-header {
+    width: 100%;
+    min-height: 75px;
+    background: #f1f1f1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 0;
+
+    h4 {
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 20px;
+      margin: 0 0 5px;
+      color: #080808;
+    }
+
+    .portfolio-breadcrumb {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      font-size: 10px;
+
+      a,
+      span {
+        color: #111111;
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: #e95070;
+      }
+    }
+  }
+
+  // Main Container
+  .portfolio-main-container {
+    width: 100%;
+    max-width: 1140px;
+    padding-top: 52px;
+    padding-bottom: 60px;
+    margin: 0 auto;
+  }
+
+  .portfolio-left-content {
+    padding-left: 12px;
+    padding-right: 25px;
+  }
+
+  // Main Image
+  .portfolio-main-image {
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  // Intro Section
+  .portfolio-intro {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 19px;
+    margin-bottom: 20px;
+
+    .portfolio-letter {
+      width: 52px;
+      height: 53px;
+      min-width: 52px;
+      background: #e95070;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      font-weight: 600;
+    }
+
+    p {
+      color: #25213b;
+      font-size: 13px;
+      line-height: 23px;
+      margin: 0;
+      padding-top: 1px;
+    }
+  }
+
+  // Description
+  .portfolio-description {
+    margin-top: 19px;
+
+    p {
+      font-size: 13px;
+      line-height: 23px;
+      color: #25213b;
+      margin-bottom: 0;
+      text-align: left;
+    }
+  }
+
+  // Testimonial Cards
+  .portfolio-testimonial-row {
+    margin-top: 25px;
+    margin-left: -12px;
+    margin-right: -12px;
+
+    > div {
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+  }
+
+  .portfolio-testimonial {
+    width: 100%;
+    margin-bottom: 15px;
+
+    .testimonial-cover {
+      width: 100%;
+      height: 200px;
+      display: block;
+      object-fit: cover;
+    }
+
+    .testimonial-card-body {
+      position: relative;
+      width: 94%;
+      min-height: 145px;
+      margin: -30px auto 0;
+      padding: 18px 20px;
+      background: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+      z-index: 1;
+
+      p {
+        color: #25213b;
+        font-size: 12px;
+        line-height: 21px;
+        margin-bottom: 15px;
+      }
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      img {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      h6 {
+        font-size: 12px;
+        color: #111111;
+        margin: 0 0 3px;
+        font-weight: 600;
+      }
+
+      span {
+        font-size: 11px;
+        color: #e95070;
+      }
+    }
+  }
+
+  .portfolio-second-description {
+    margin-top: 39px;
+  }
+
+  // Gallery
+  .portfolio-gallery {
+    margin-top: 20px;
+
+    > div {
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+
+    img {
+      width: 100%;
+      height: 210px;
+      display: block;
+      object-fit: cover;
+    }
+
+    span {
+      display: block;
+      font-size: 11px;
+      color: #888888;
+      margin-top: 7px;
+    }
+  }
+
+  .portfolio-last-description {
+    margin-top: 25px;
+
+    p {
+      margin-bottom: 15px;
+    }
+  }
+
+  // Sidebar
+  .portfolio-sidebar {
+    padding-left: 20px;
+    padding-right: 12px;
+
+    .sidebar-widget {
+      margin-bottom: 28px;
+
+      h5 {
+        font-size: 15px;
+        font-weight: 600;
+        color: #111111;
+        border-bottom: 1px solid #e7e7e7;
+        padding-bottom: 10px;
+        margin-bottom: 15px;
+      }
+    }
+
+    // Categories
+    .category-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin-bottom: 12px;
+
+        a {
+          font-size: 13px;
+          color: #777777;
+          text-decoration: none;
+          transition: 0.3s;
+
+          &:hover {
+            color: #e95070;
+          }
+        }
+      }
+    }
+
+    // Colors
+    .color-widget {
+      margin-top: 25px;
+    }
+
+    .color-list {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 9px;
+
+      span {
+        display: block;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        border: 1px solid #eeeeee;
+      }
+    }
+
+    // Tags
+    .tags-widget {
+      margin-top: 26px;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 6px;
+      row-gap: 10px;
+
+      a {
+        color: #777777;
+        font-size: 12px;
+        text-decoration: none;
+        transition: 0.3s;
+
+        &:hover {
+          color: #e95070;
+        }
+      }
+    }
+  }
+}
+
+// Tablet Responsive
+@media (max-width: 991px) {
+  .portfolio-details-page {
+    .portfolio-main-container {
+      max-width: 100%;
+    }
+
+    .portfolio-left-content {
+      padding-right: 12px;
+    }
+
+    .portfolio-sidebar {
+      padding-left: 12px;
+    }
+
+    .portfolio-main-image {
+      height: 300px;
+    }
+  }
+}
+
+// Mobile Responsive
+@media (max-width: 767px) {
+  .portfolio-details-page {
+    .portfolio-main-container {
+      padding-top: 25px;
+      padding-bottom: 35px;
+    }
+
+    .portfolio-main-image {
+      height: 240px;
+    }
+
+    .portfolio-intro {
+      gap: 10px;
+
+      .portfolio-letter {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 30px;
+      }
+
+      p {
+        font-size: 12px;
+        line-height: 20px;
+      }
+    }
+
+    .portfolio-description p {
+      font-size: 12px;
+      line-height: 21px;
+    }
+
+    .portfolio-sidebar {
+      margin-top: 30px;
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+
+    .portfolio-testimonial .testimonial-cover {
+      height: 180px;
+    }
+
+    .portfolio-gallery img {
+      height: 180px;
+      margin-bottom: 15px;
+    }
+  }
+}
+
+// Small Mobile
+@media (max-width: 575px) {
+  .portfolio-details-page {
+    .portfolio-main-image {
+      height: 200px;
+    }
+
+    .portfolio-testimonial-row > div {
+      width: 100%;
+    }
+
+    .portfolio-gallery > div {
+      width: 100%;
+    }
+  }
+}

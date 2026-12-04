@@ -1,0 +1,429 @@
+.home-container {
+  background-color: rgb(251, 224, 224);
+  min-height: 100vh;
+}
+
+
+
+ /* Header Css */
+
+
+
+.header-icon {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #e63946;
+  border-radius: 50%;
+  color: #e63946;
+  background-color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.header-icon:hover {
+  background-color: #e63946;
+  color: white;
+}
+
+.icon-badge {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+}
+
+
+   /* ServiceFeatures.css */
+.service-features {
+  position: relative;
+  z-index: 10;
+  background: #ffffff;
+  padding: 30px 20px;
+  margin-top: -60px;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+ /* .flower-card */
+
+.flower-card {
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.flower-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.flower-card:hover img {
+  transform: scale(1.1);
+}
+
+
+/* NewArrival.css */
+
+
+.new-arrival-heading {
+  font-family: "Satoshi", sans-serif !important;
+   font-weight: 900;
+  font-size: 32px;
+  color: #010101;
+}
+.new-arrival-card {
+  text-align: center;
+  overflow: hidden;
+}
+
+.new-arrival-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.hover-flower {
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.hover-flower img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.hover-flower img:hover {
+  transform: scale(1.08);
+}
+
+
+
+
+/* Deal of the Day Banner CSS */
+
+.deal-banner {
+  background-color: #fce8e8;
+  padding: 40px 25px;
+  border-radius: 5px;
+}
+
+.deal-content h2 {
+  font-size: 40px;
+  font-weight: 900;
+  color: #222;
+}
+
+.deal-content p {
+  color: #555;
+  margin: 15px 0 25px;
+}
+.deal-image {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.deal-image:hover {
+  transform: scale(1.08);
+}
+
+
+/* latest css */
+
+.latest-news-card p {
+  color: #222;
+  /* font-size: 15px; */
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.latest-news-card p:hover {
+  color: #e34b68;
+}
+
+.news-line {
+  width: 48px;
+  height: 2px;
+  background-color: #e34b68;
+  transition: width 0.3s ease;
+}
+
+/* .latest-news-card:hover .news-line {
+  width: 65px;
+} */
+.latest-news-card {
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.latest-news-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.latest-news-card:hover img {
+  transform: scale(1.08);
+}
+
+.latest-news-card p {
+  color: #222;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.latest-news-card p:hover {
+  color: #e34b68;
+}
+
+.news-line {
+  width: 48px;
+  height: 2px;
+  background-color: #e34b68;
+}
+
+.heading-line {
+  width: 48px;
+  height: 2px;
+  background-color: #d94b65;
+  margin: 10px auto 0;
+}
+
+.news-meta {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  color: #888;
+}
+
+.news-meta i {
+  margin-right: 4px;
+}
+
+
+
+  /* Brand Logos CSS */
+.brand-section {
+  border-top: 1px solid #eeeeee;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.brand-logo {
+  color: #999;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.brand-logo:hover {
+  color: #d94b65;
+}
+
+
+
+/* .brand-logo */
+
+.brand-image {
+  width: 150px;
+  height: 90px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.brand-image:hover {
+  transform: scale(1.1);
+}
+
+
+
+
+
+
+
+/* Product image */
+.product-badge {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  z-index: 6;
+  padding: 4px 10px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: bold;
+  pointer-events: none;
+}
+.product-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  background: #f7f7f7;
+}
+.product-badge.discount {
+  background: #91bd55;
+}
+
+.product-badge.hot {
+  background: #df5275;
+}
+.product-image-wrapper img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* Image hover */
+.new-arrival-card:hover .product-image-wrapper img {
+  transform: scale(1.05);
+}
+
+/* Product icons */
+.product-icons {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 5;
+}
+
+/* Show icons on hover */
+.new-arrival-card:hover .product-icons {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.product-icons button {
+  flex: 1;
+  height: 38px;
+  border: none;
+  background: #666;
+  color: white;
+  cursor: pointer;
+}
+
+.product-icons button:nth-child(2) {
+  background: #df5275;
+}
+
+.product-icons button:hover {
+  background: #333;
+}
+/* 
+    Add to Carst  succfull icon */
+
+.success-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #e5f7e9;
+  color: #28a745;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  margin: 0 auto;
+}
+
+/* qick preview btn */
+
+.size-btn {
+  width: 40px;
+  height: 38px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.size-btn:hover {
+  background: #dc3545;
+  color: white;
+  border-color: #dc3545;
+}
+
+/* Quantity buttons */
+.quantity-box button {
+  width: 35px;
+  height: 38px;
+  border: none;
+  background: white;
+  color: #333;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.quantity-box button:hover {
+  background: #dc3545;
+  color: white;
+}
+
+/* Add to Cart button */
+.add-cart-btn {
+  background: white !important;
+  color: #333 !important;
+  border: 1px solid #ddd !important;
+  border-radius: 4px !important;
+}
+
+.add-cart-btn:hover {
+  background: #dc3545 !important;
+  color: white !important;
+  border-color: #dc3545 !important;
+}
+
+/* Wishlist button */
+.wishlist-btn {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  color: #333;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.wishlist-btn:hover {
+  background: #dc3545;
+  color: white;
+  border-color: #dc3545;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
